@@ -1,0 +1,12 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "age": "21",
+      "location": "California",
+      "race": ""
+    }
+  ],
+  "activeProfileId": 1
+}

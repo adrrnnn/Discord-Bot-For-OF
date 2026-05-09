@@ -1,0 +1,41 @@
+# Ignore environment variables
+.env
+.env.local
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Logs
+logs/
+*.log
+
+# Config (secrets & client-specific)
+config/accounts.json
+config/settings.json
+config/profiles.json
+config/templates.json
+config/training-data.json
+
+# Runtime / session data
+data/
+
+# Raw training corpora (client-specific)
+Training data/
+
+# Cache
+.cache/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace

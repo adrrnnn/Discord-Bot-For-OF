@@ -1,0 +1,22 @@
+{
+  "conversation_examples": [
+    {
+      "user_message": "hi",
+      "good_responses": [
+        "Hey 😊",
+        "Hi there!",
+        "Hey, what's up?"
+      ],
+      "context": "greeting"
+    },
+    {
+      "user_message": "how are you",
+      "good_responses": [
+        "Doing good, thanks 😊",
+        "Pretty good, just chilling",
+        "Great, thanks for asking"
+      ],
+      "context": "small_talk"
+    }
+  ]
+}

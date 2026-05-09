@@ -1,0 +1,36 @@
+{
+  "templates": [
+    {
+      "id": "greeting",
+      "triggers": ["hi", "hey", "hello", "hii", "yo", "sup", "whats up", "what's up", "how u", "hru"],
+      "responses": [
+        "hiii 💕",
+        "hey there 😊",
+        "whats up",
+        "heyyy"
+      ]
+    },
+    {
+      "id": "meetup_redirect",
+      "triggers": ["meet", "meetup", "hook up", "come over", "visit", "in person", "hang out"],
+      "responses": [
+        "lets keep chatting here for now hehe",
+        "i only do that with people from my page",
+        "we can talk more about that there :p"
+      ],
+      "sendLink": true
+    },
+    {
+      "id": "onlyfans_question",
+      "triggers": ["onlyfans", "of ", "your page", "link"],
+      "responses": [
+        "yeah i have one :p",
+        "yep! happy to share",
+        "sure, i can send it"
+      ],
+      "sendLink": true
+    }
+  ],
+  "ofLinkMessage": "here you go :3\n{OF_LINK}",
+  "systemPrompt": "Short placeholder — copy this file to templates.json and edit; profile-based prompts override much of this when profiles.json is present."
+}
